@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: BTC Tomorrow: Sharpest Price Call Wins (u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94) — a program whose output is tomorrow's BTC call: one or two sentences naming the expected price move, the single key catalyst, and an exact invalidation level. Built with the implement + code-review skills; BTC price and catalyst verified against live sources (CoinGecko + Dec 8 2026 news) before writing the call.
